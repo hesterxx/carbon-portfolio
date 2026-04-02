@@ -1,0 +1,44 @@
+@import "tailwindcss";
+
+:root {
+  --background: 30 100% 97%;
+  --foreground: 10 20% 20%;
+  --card: 0 0% 100%;
+  --card-foreground: 10 20% 20%;
+  --primary: 320 90% 28%;
+  --primary-foreground: 0 0% 100%;
+  --secondary: 310 20% 70%;
+  --secondary-foreground: 10 20% 20%;
+  --muted: 30 20% 90%;
+  --muted-foreground: 10 15% 40%;
+  --border: 30 20% 85%;
+  --input: 30 20% 85%;
+  --ring: 320 90% 28%;
+}
+
+.dark {
+  --background: 10 20% 10%;
+  --foreground: 30 10% 90%;
+  --card: 10 20% 15%;
+  --card-foreground: 30 10% 90%;
+  --primary: 320 90% 35%;
+  --primary-foreground: 0 0% 100%;
+  --secondary: 310 20% 60%;
+  --secondary-foreground: 30 10% 90%;
+  --muted: 10 15% 20%;
+  --muted-foreground: 30 5% 70%;
+  --border: 10 15% 25%;
+  --input: 10 15% 25%;
+  --ring: 320 90% 35%;
+}
+
+* {
+  border-color: hsl(var(--border));
+}
+
+body {
+  background-color: hsl(var(--background));
+  color: hsl(var(--foreground));
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
